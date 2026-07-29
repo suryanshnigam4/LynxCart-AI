@@ -1,0 +1,6 @@
+order_id,customer_id,product,status,price
+ORD1001,C001,Wireless Mouse,Delivered,899
+ORD1002,C002,Gaming Keyboard,Shipped,2499
+ORD1003,C003,Bluetooth Speaker,Processing,1999
+ORD1004,C004,Smart Watch,Cancelled,3999
+ORD1005,C005,Laptop Stand,Delivered,1299

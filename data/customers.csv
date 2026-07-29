@@ -1,0 +1,6 @@
+customer_id,name,email,phone,city
+C001,Rahul Sharma,rahul@gmail.com,9876543210,Mumbai
+C002,Priya Singh,priya@gmail.com,9876543211,Delhi
+C003,Amit Verma,amit@gmail.com,9876543212,Lucknow
+C004,Neha Gupta,neha@gmail.com,9876543213,Pune
+C005,Arjun Mehta,arjun@gmail.com,9876543214,Bangalore

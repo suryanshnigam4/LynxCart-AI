@@ -1,0 +1,3 @@
+refund_id,order_id,status,amount
+R001,ORD1004,Approved,3999
+R002,ORD1002,Pending,2499
